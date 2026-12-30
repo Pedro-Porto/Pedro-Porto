@@ -2,10 +2,6 @@
 
 **Full-Stack & Platform Engineer** at [AI Collaborator](https://aicollaborator.com) and Computer Engineering student at USP.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform,prometheus,grafana,go,py,ts,react,nextjs,kafka,postgres" alt="AWS, Kubernetes, Terraform, Prometheus, Grafana, Go, Python, TypeScript, React, Next.js, Kafka, PostgreSQL" />
-</p>
-
 ### Highlights
 
 - 🏆 **Best Paper Award, IEEE SmartIoT 2026**: [From Deployment to Operation](https://ieeexplore.ieee.org/document/11677784), a reproducible IoT testbed for smart buildings. Its HVAC control cut monthly energy use by 55.7% in a university lab. Co-author.
@@ -17,8 +13,8 @@
 - **[lens](https://github.com/Pedro-Porto/lens)**: full-quality photo gallery, protected from crawlers. Astro, TypeScript.
 - **[polygons](https://github.com/Pedro-Porto/polygons)**: 3D renderer running entirely on the CPU, with z-buffer, clipping and Phong shading. C++.
 
-<p>
-  <a href="https://github.com/Pedro-Porto/polygons"><img src="polygons.gif" width="400" alt="Rotating cube rendered on the CPU with Phong shading" /></a>
+<p align="center">
+  <a href="https://github.com/Pedro-Porto/polygons"><img src="polygons.gif" width="280" alt="Rotating cube rendered on the CPU with Phong shading" /></a>
 </p>
 
 ### Stack
