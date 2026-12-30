@@ -4,7 +4,7 @@
 
 ### Highlights
 
-- 🏆 **Best Paper Award, IEEE SmartIoT 2026**: [From Deployment to Operation](https://ieeexplore.ieee.org/document/11677784), a reproducible IoT testbed for smart buildings. Its HVAC control cut monthly energy use by 55.7% in a university lab. Co-author.
+- 🏆 **Best Paper Award, IEEE SmartIoT 2026**: [From Deployment to Operation](https://ieeexplore.ieee.org/document/11677784), a complete IoT platform we built and deployed at USP. Devices set themselves up, get firmware updates over the air, and report their own health. C++, ESP32, FreeRTOS, MQTT, CoAP, Spring Boot.
 - 🥇 **1st place, BTG Pactual hackathon**: [hackathon-btg](https://github.com/Pedro-Porto/hackathon-btg) reads payment slips and turns existing loans into better credit offers. Kafka, Python, AWS Textract.
 
 ### Projects
