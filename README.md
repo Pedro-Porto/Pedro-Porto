@@ -1,94 +1,31 @@
-<h1 align="center">hey there 👋</h1>
+# Hi, I'm Pedro
 
-###
+**Full-Stack & Platform Engineer** at [AI Collaborator](https://aicollaborator.com) and Computer Engineering student at USP.
 
-<h3 align="left">👩‍💻  About Me</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform,prometheus,grafana,go,py,ts,react,nextjs,kafka,postgres" alt="AWS, Kubernetes, Terraform, Prometheus, Grafana, Go, Python, TypeScript, React, Next.js, Kafka, PostgreSQL" />
+</p>
 
-###
+### Highlights
 
-<p align="left">I'm Pedro<br><br>- 🧑‍💻 I'm studying Computer Engineering at USP (University of São Paulo).<br>- 💼 On my GitHub, you’ll find personal projects as well as some from my university courses.<br>- 📚 Lately, I’ve been really into learning web development.<br>- 🌐 I also built a website to help students choose their course in the SISU process. You can check it out on <a href="https://meusisu.com">meusisu.com</a> </p>
+- 🏆 **Best Paper Award, IEEE SmartIoT 2026**: [From Deployment to Operation](https://ieeexplore.ieee.org/document/11677784), a reproducible IoT testbed for smart buildings. Its HVAC control cut monthly energy use by 55.7% in a university lab. Co-author.
+- 🥇 **1st place, BTG Pactual hackathon**: [hackathon-btg](https://github.com/Pedro-Porto/hackathon-btg) reads payment slips and turns existing loans into better credit offers. Kafka, Python, AWS Textract.
 
-###
+### Projects
 
-<h3 align="left">🛠 Language and tools</h3>
+- **[meusisu.com](https://meusisu.com)**: helps Brazilian students choose their course in the SISU process.
+- **[lens](https://github.com/Pedro-Porto/lens)**: full-quality photo gallery, protected from crawlers. Astro, TypeScript.
+- **[polygons](https://github.com/Pedro-Porto/polygons)**: 3D renderer running entirely on the CPU, with z-buffer, clipping and Phong shading. C++.
 
-###
+<p>
+  <a href="https://github.com/Pedro-Porto/polygons"><img src="polygons.gif" width="400" alt="Rotating cube rendered on the CPU with Phong shading" /></a>
+</p>
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=angular" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kafka" height="40" alt="apachekafka logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=arduino" height="40" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/c++/00599C" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/go/00ADD8" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=materialui" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nginx/009639" height="40" alt="nginx logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=spring" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="terraform logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-</div>
+### Stack
 
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-<div align="center">
-
-
-  <img src="https://github-readme-stats.vercel.app/api?username=Pedro-Porto&theme=dark&hide_border=true&include_all_commits=true" height="160" alt="stats graph"  />
-
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Porto&theme=dark&hide_border=true&include_all_commits=true&layout=compact" height="160" alt="languages graph"  />
-
-
-</div>
-
-
-###
+- **Infrastructure:** AWS, Kubernetes, Terraform, Argo CD
+- **Observability:** Prometheus, Grafana, OpenTelemetry, EFK, CloudWatch, Sentry, Zabbix
+- **Full-stack:** React, Next.js, FastAPI, Spring Boot, PostgreSQL, Redis, Kafka
+- **Languages:** Go, Python, TypeScript, Java, C++
+- **AI:** MCP servers, Langfuse, LLM workflows
+- **IoT:** ESP32, FreeRTOS, MQTT, CoAP
