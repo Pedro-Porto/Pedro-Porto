@@ -2,6 +2,8 @@
 
 **Full-Stack & Platform Engineer** at [AI Collaborator](https://aicollaborator.com) and Computer Engineering student at USP.
 
+My projects, drawn as one systems diagram: **[pedro-porto.com](https://pedro-porto.com)**
+
 ### Highlights
 
 - 🏆 **Best Paper Award, IEEE SmartIoT 2026**: [From Deployment to Operation](https://ieeexplore.ieee.org/document/11677784), a complete IoT platform we built and deployed at USP. Devices set themselves up, get firmware updates over the air, and report their own health. C++, ESP32, FreeRTOS, MQTT, CoAP, Spring Boot.
